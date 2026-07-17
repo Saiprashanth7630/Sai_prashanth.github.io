@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivakoti Sai Prashanth | Portfolio</title>
+    <!-- Dynamic SVG Initials Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230f172a%22/><text x=%2250%%22 y=%2260%%22 font-size=%2246%22 font-weight=%22800%22 font-family=%22Sora, sans-serif%22 fill=%22%23f43f5e%22 text-anchor=%22middle%22>SP</text></svg>">
+    
+    <!-- Google Fonts: Sora (Headings) & IBM Plex Sans (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        heading: ['Sora', 'sans-serif'],
+                        body: ['"IBM Plex Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#fff1f2',
+                            100: '#ffe4e6',
+                            400: '#fb7185',
+                            500: '#f43f5e',
+                            600: '#e11d48',
+                            900: '#881337',
+                        },
+                        darkbg: '#0b0f19',
+                        panelbg: '#111827',
+                        cardbg: '#1f2937',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'IBM Plex Sans', sans-serif;
+            background-color: #0b0f19;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Sora', sans-serif;
+        }
+        /* Custom scrollbar styling */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0b0f19;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1f2937;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #f43f5e;
+        }
+        .active-nav-link {
+            color: #f43f5e !important;
+            border-left-color: #f43f5e !important;
+            padding-left: 1.50rem !important;
+        }
+    </style>
+</head>
+<body class="text-slate-300 antialiased selection:bg-brand-900 selection:text-brand-100">
+
+    <!-- Main Container -->
+    <div class="min-h-screen lg:flex">
+
+        <!-- LEFT PANEL (Fixed on Desktop, Top Card on Mobile) -->
+        <aside class="lg:w-[40%] xl:w-[35%] lg:h-screen lg:sticky lg:top-0 bg-slate-950 border-b lg:border-b-0 lg:border-r border-slate-800/80 px-6 py-12 lg:p-16 flex flex-col justify-between z-10">
+            <div>
+                <!-- Initials Logo Block -->
+                <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-to-tr from-brand-600 to-amber-500 text-white font-heading font-extrabold text-2xl shadow-lg shadow-brand-500/10 mb-8">
+                    SP
+                </div>
+
+                <!-- Bio Intro -->
+                <h1 class="text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
+                    Shivakoti Sai <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-amber-400">Prashanth</span>
+                </h1>
+                <p class="mt-4 text-brand-400 font-medium tracking-wide text-sm uppercase font-heading">
+                    Full-Stack Developer & Software Engineer
+                </p>
+                <p class="mt-6 text-slate-400 leading-relaxed text-sm lg:text-base max-w-sm">
+                    Motivated Computer Science undergraduate passionate about building highly scalable web applications, optimizing workflows, and implementing modern architectures.
+                </p>
+
+                <!-- Navigation (Desktop only) -->
+                <nav class="hidden lg:flex flex-col gap-4 mt-12 border-l border-slate-800/80">
+                    <a href="#about" class="nav-link border-l-2 border-transparent pl-4 py-1 text-slate-400 hover:text-white transition-all duration-300 font-medium text-sm tracking-wide">
+                        01 / ABOUT & EXPERIENCE
+                    </a>
+                    <a href="#projects" class="nav-link border-l-2 border-transparent pl-4 py-1 text-slate-400 hover:text-white transition-all duration-300 font-medium text-sm tracking-wide">
+                        02 / SELECTED PROJECTS
+                    </a>
+                    <a href="#skills" class="nav-link border-l-2 border-transparent pl-4 py-1 text-slate-400 hover:text-white transition-all duration-300 font-medium text-sm tracking-wide">
+                        03 / CORE SKILLS
+                    </a>
+                    <a href="#education" class="nav-link border-l-2 border-transparent pl-4 py-1 text-slate-400 hover:text-white transition-all duration-300 font-medium text-sm tracking-wide">
+                        04 / ACADEMICS & RECOGNITIONS
+                    </a>
+                </nav>
+            </div>
+
+            <!-- Social Links & Metadata footer -->
+            <div class="mt-12 lg:mt-0">
+                <div class="flex items-center gap-4 mb-6">
+                    <a href="https://github.com/Saiprashanth7630" target="_blank" rel="noopener noreferrer" class="p-2.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-brand-500 text-slate-400 hover:text-brand-400 hover:scale-105 transition-all duration-300" aria-label="GitHub Profile">
+                        <i data-lucide="github" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/sai-prashanth-shivakoti-7503932b3/" target="_blank" rel="noopener noreferrer" class="p-2.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-brand-500 text-slate-400 hover:text-brand-400 hover:scale-105 transition-all duration-300" aria-label="LinkedIn Profile">
+                        <i data-lucide="linkedin" class="w-5 h-5"></i>
+                    </a>
+                    <a href="mailto:prashanthshivakoti@gmail.com" class="p-2.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-brand-500 text-slate-400 hover:text-brand-400 hover:scale-105 transition-all duration-300" aria-label="Send Email">
+                        <i data-lucide="mail" class="w-5 h-5"></i>
+                    </a>
+                </div>
+                <div class="text-xs text-slate-500 flex flex-col gap-1">
+                    <span>📍 Hyderabad, India</span>
+                    <span>📞 +91 6301477526</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- RIGHT SCROLLING CONTENT -->
+        <main class="lg:w-[60%] xl:w-[65%] px-6 py-12 lg:p-24 space-y-24">
+
+            <!-- ABOUT & EXPERIENCE SECTION -->
+            <section id="about" class="scroll-mt-24 space-y-8">
+                <div class="flex items-center gap-4">
+                    <span class="text-xs font-bold text-brand-500 tracking-widest font-heading">01 /</span>
+                    <h2 class="text-2xl font-extrabold text-white tracking-tight uppercase">About & Professional Experience</h2>
+                    <div class="h-[1px] bg-slate-800 flex-grow"></div>
+                </div>
+
+                <div class="prose prose-invert max-w-none text-slate-400 leading-relaxed text-base lg:text-lg">
+                    <p>
+                        I am a focused Computer Science undergraduate specialized in architecting and implementing modern full-stack systems. My technical worldview revolves around creating high-integrity, data-driven platforms that connect robust backends to smooth web frontends.
+                    </p>
+                </div>
+
+                <!-- Timeline Experience Item -->
+                <div class="relative pl-6 border-l border-slate-800 space-y-4">
+                    <!-- Chronological Indicator Dot -->
+                    <div class="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-brand-500 ring-4 ring-brand-950"></div>
+                    
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                        <div>
+                            <h3 class="text-lg font-bold text-white">Blockchain Developer Intern</h3>
+                            <p class="text-sm text-brand-400 font-medium">Information Data Solutions</p>
+                        </div>
+                        <span class="text-xs px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-slate-400 self-start sm:self-center font-heading">
+                            May 2025
+                        </span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Worked directly on building a high-integrity, blockchain-based system targeted at improving end-to-end transparency inside the carbon credits marketplace. Contributed to design layouts, and executed system integrations ensuring traceability, transactional trust, and overall data metrics validity across active exchanges.
+                    </p>
+                </div>
+            </section>
+
+            <!-- PROJECTS SECTION -->
+            <section id="projects" class="scroll-mt-24 space-y-8">
+                <div class="flex items-center gap-4">
+                    <span class="text-xs font-bold text-brand-500 tracking-widest font-heading">02 /</span>
+                    <h2 class="text-2xl font-extrabold text-white tracking-tight uppercase">Selected Projects</h2>
+                    <div class="h-[1px] bg-slate-800 flex-grow"></div>
+                </div>
+
+                <div class="grid gap-6">
+                    <!-- Project 1 -->
+                    <div class="group relative p-6 lg:p-8 rounded-2xl bg-gradient-to-b from-slate-900 to-slate-950 border border-slate-800/80 hover:border-brand-500/50 transition-all duration-300 shadow-xl">
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="p-3 rounded-xl bg-brand-500/10 text-brand-400">
+                                <i data-lucide="shield-check" class="w-6 h-6"></i>
+                            </span>
+                            <div class="flex gap-3">
+                                <a href="https://github.com/Saiprashanth7630" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-slate-900 text-slate-400 hover:text-white transition-colors duration-200" title="View Source">
+                                    <i data-lucide="github" class="w-5 h-5"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-white group-hover:text-brand-400 transition-colors duration-200">
+                            Attendance Management System
+                        </h3>
+                        <p class="mt-3 text-slate-400 text-sm leading-relaxed">
+                            A highly optimized, full-stack enterprise web portal designed to track and calculate student attendance logs. Incorporates granular user authentication guards, fast relational calculation queries, and dynamic automated analytics graphs.
+                        </p>
+                        <div class="mt-6 flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 text-xs rounded-md bg-slate-900 border border-slate-800 text-slate-400">ReactJS</span>
+                            <span class="px-2.5 py-1 text-xs rounded-md bg-slate-900 border border-slate-800 text-slate-400">JavaScript</span>
+                            <span class="px-2.5 py-1 text-xs rounded-md bg-slate-900 border border-slate-800 text-slate-400">HTML5 / CSS3</span>
+                            <span class="px-2.5 py-1 text-xs rounded-md bg-slate-900 border border-slate-800 text-slate-400">Database Engine</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="group relative p-6 lg:p-8 rounded-2xl bg-gradient-to-b from-slate-900 to-slate-950 border border-slate-800/80 hover:border-brand-500/50 transition-all duration-300 shadow-xl">
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="p-3 rounded-xl bg-amber-500/10 text-amber-400">
+                                <i data-lucide="cpu" class="w-6 h-6"></i>
+                            </span>
+                            <div class="flex gap-3">
+                                <a href="https://github.com/Saiprashanth7630" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-slate-900 text-slate-400 hover:text-white transition-colors duration-200" title="View Source">
+                                    <i data-lucide="github" class="w-5 h-5"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-white group-hover:text-brand-400 transition-colors duration-200">
+                            Cloud Cost Optimization using ML
+                        </h3>
+                        <p class="mt-3 text-slate-400 text-sm leading-relaxed">
+                            An intelligent system leverage Machine Learning algorithms to analyze historical and real-time activity metrics to predict future spikes and scale AWS container clusters dynamically. Built-in system layers include secure overriding logic audits alongside a live console UI visualizing cost-savings metrics.
+                        </p>
+                        <div class="mt-6 flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 text-xs rounded-md bg-slate-900 border border-slate-800 text-slate-400">Python</span>
+                            <span class="px-2.5 py-1 text-xs rounded-md bg-slate-900 border border-slate-800 text-slate-400">AWS</span>
+                            <span class="px-2.5 py-1 text-xs rounded-md bg-slate-900 border border-slate-800 text-slate-400">Machine Learning</span>
+                            <span class="px-2.5 py-1 text-xs rounded-md bg-slate-900 border border-slate-800 text-slate-400">React Dashboard</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SKILLS SECTION -->
+            <section id="skills" class="scroll-mt-24 space-y-8">
+                <div class="flex items-center gap-4">
+                    <span class="text-xs font-bold text-brand-500 tracking-widest font-heading">03 /</span>
+                    <h2 class="text-2xl font-extrabold text-white tracking-tight uppercase">Core Skills</h2>
+                    <div class="h-[1px] bg-slate-800 flex-grow"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Langs & DBs -->
+                    <div class="p-6 rounded-2xl bg-slate-950/60 border border-slate-800/85">
+                        <h3 class="text-white font-bold text-base mb-4 flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span> Languages & Databases
+                        </h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-sm border border-slate-800/80">Java</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-sm border border-slate-800/80">Python</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-sm border border-slate-800/80">C Language</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-sm border border-slate-800/80">MySQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Web Dev & Cloud -->
+                    <div class="p-6 rounded-2xl bg-slate-950/60 border border-slate-800/85">
+                        <h3 class="text-white font-bold text-base mb-4 flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span> Web & Cloud Platforms
+                        </h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-sm border border-slate-800/80">ReactJS</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-sm border border-slate-800/80">JavaScript (ES6+)</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-sm border border-slate-800/80">HTML5 / CSS3</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-sm border border-slate-800/80">AWS Cloud</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools & Developer Environment -->
+                    <div class="p-6 rounded-2xl bg-slate-950/60 border border-slate-800/85 md:col-span-2">
+                        <h3 class="text-white font-bold text-base mb-4 flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span> Ecosystem & Developer Tools
+                        </h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-sm border border-slate-800/80">Git & Version Control</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-sm border border-slate-800/80">GitHub</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-sm border border-slate-800/80">Postman API</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-sm border border-slate-800/80">VS Code IDE</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- EDUCATION & ACCOMPLISHMENTS -->
+            <section id="education" class="scroll-mt-24 space-y-12">
+                
+                <!-- Education sub block -->
+                <div class="space-y-8">
+                    <div class="flex items-center gap-4">
+                        <span class="text-xs font-bold text-brand-500 tracking-widest font-heading">04 /</span>
+                        <h2 class="text-2xl font-extrabold text-white tracking-tight uppercase">Education & History</h2>
+                        <div class="h-[1px] bg-slate-800 flex-grow"></div>
+                    </div>
+
+                    <div class="grid gap-6">
+                        <!-- B.Tech Card -->
+                        <div class="p-6 rounded-2xl bg-slate-900/40 border border-slate-800/80 flex flex-col sm:flex-row justify-between items-start gap-4">
+                            <div>
+                                <span class="text-xs font-bold text-brand-400 uppercase tracking-widest font-heading">2023 — 2027</span>
+                                <h3 class="text-lg font-bold text-white mt-1">B.Tech in Computer Science</h3>
+                                <p class="text-slate-400 text-sm mt-1">Geethanjali College of Engineering and Technology</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="inline-block px-4 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-brand-400 font-bold text-sm font-heading">
+                                    CGPA: 8.6
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Intermediate Card -->
+                        <div class="p-6 rounded-2xl bg-slate-900/40 border border-slate-800/80 flex flex-col sm:flex-row justify-between items-start gap-4">
+                            <div>
+                                <span class="text-xs font-bold text-brand-400 uppercase tracking-widest font-heading">2021 — 2023</span>
+                                <h3 class="text-lg font-bold text-white mt-1">Intermediate Education</h3>
+                                <p class="text-slate-400 text-sm mt-1">Narayana Junior College</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="inline-block px-4 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-brand-400 font-bold text-sm font-heading">
+                                    95.7 %
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications block -->
+                <div class="space-y-6">
+                    <h3 class="text-white font-bold text-lg flex items-center gap-2">
+                        <i data-lucide="award" class="text-brand-500 w-5 h-5"></i> Industry Credentials
+                    </h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800/80">
+                            <p class="text-xs text-brand-400 font-bold font-heading">ORACLE</p>
+                            <h4 class="text-white font-semibold text-sm mt-1">Java & MySQL</h4>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800/80">
+                            <p class="text-xs text-brand-400 font-bold font-heading">NPTEL</p>
+                            <h4 class="text-white font-semibold text-sm mt-1">DBMS, Joy of Computing using Python</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hackathons / Ideas Competitions -->
+                <div class="space-y-6">
+                    <h3 class="text-white font-bold text-lg flex items-center gap-2">
+                        <i data-lucide="lightbulb" class="text-brand-500 w-5 h-5"></i> Competitions & Ideas
+                    </h3>
+                    <div class="grid gap-4">
+                        <!-- SIH -->
+                        <div class="p-5 rounded-2xl bg-slate-900/50 border border-slate-800/50 flex gap-4 items-start">
+                            <div class="p-2.5 rounded-xl bg-brand-500/10 text-brand-400 shrink-0">
+                                <i data-lucide="cloud-lightning" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold text-sm">Smart India Hackathon (SIH 2025)</h4>
+                                <p class="text-slate-400 text-sm mt-1 leading-relaxed">
+                                    Conceptualized & designed <span class="text-white">"Megh Dhoot"</span> — a Postal code-based, reliable weather alert system optimized to stream vital safety updates via automated standard SMS and direct telecalling pipelines.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Geenovate 2025 -->
+                        <div class="p-5 rounded-2xl bg-slate-900/50 border border-slate-800/50 flex gap-4 items-start">
+                            <div class="p-2.5 rounded-xl bg-amber-500/10 text-amber-400 shrink-0">
+                                <i data-lucide="landmark" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold text-sm">Geenovate 2025</h4>
+                                <p class="text-slate-400 text-sm mt-1 leading-relaxed">
+                                    Engineered a safe framework blueprint for high-integrity, automated <span class="text-white">Government Fund Allocation Processes</span> targeting state sectors and rural program deployments.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Geenovate 2024 -->
+                        <div class="p-5 rounded-2xl bg-slate-900/50 border border-slate-800/50 flex gap-4 items-start">
+                            <div class="p-2.5 rounded-xl bg-emerald-500/10 text-emerald-400 shrink-0">
+                                <i data-lucide="sprout" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold text-sm">Geenovate 2024</h4>
+                                <p class="text-slate-400 text-sm mt-1 leading-relaxed">
+                                    Developed a targeted, algorithmic <span class="text-white">Pesticide Suggestion System</span> aiming to maximize overall crop yields for domestic organic farming ecosystems.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- National achievements -->
+                <div class="p-6 rounded-2xl bg-gradient-to-r from-brand-950/20 to-slate-950 border border-brand-500/25 flex flex-col md:flex-row justify-between items-center gap-6">
+                    <div class="space-y-1 text-center md:text-left">
+                        <span class="text-xs font-bold text-brand-400 uppercase tracking-widest font-heading">National Level Qualifier</span>
+                        <h4 class="text-white font-bold text-lg">TCS NQT Achievement</h4>
+                        <p class="text-slate-400 text-sm">Recognized performance in programming and logical engineering paradigms.</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-center">
+                            <span class="block text-brand-400 font-extrabold text-xl font-heading">90.8%</span>
+                            <span class="text-[10px] text-slate-500 uppercase font-semibold">Programming</span>
+                        </div>
+                        <div class="px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-center">
+                            <span class="block text-slate-300 font-extrabold text-xl font-heading">74.8</span>
+                            <span class="text-[10px] text-slate-500 uppercase font-semibold">Percentile</span>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+    <!-- Custom Scroll Spy and Interactions -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Initialize Lucide SVG Icons
+            lucide.createIcons();
+
+            // Interactive Hover Light Effect for Cards
+            const cards = document.querySelectorAll('.group');
+            cards.forEach(card => {
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    card.style.setProperty('--mouse-x', `${x}px`);
+                    card.style.setProperty('--mouse-y', `${y}px`);
+                });
+            });
+
+            // Smooth Scrollspy to highlight current left nav section dynamically
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            window.addEventListener('scroll', () => {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    // Detect when section occupies screen view center
+                    if (pageYOffset >= (sectionTop - 350)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active-nav-link');
+                    if (link.getAttribute('href').slice(1) === current) {
+                        link.classList.add('active-nav-link');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
